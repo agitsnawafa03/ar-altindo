@@ -34,8 +34,15 @@
       ></video>
     </a-assets>
 
-    <!-- MARKER -->
-    <a-marker preset="hiro">
+    <!-- CUSTOM MARKER ALTINDO -->
+    <a-marker
+      type="pattern"
+      url="altindo.patt"
+      smooth="true"
+      smoothCount="10"
+      smoothTolerance="0.01"
+      smoothThreshold="5"
+    >
 
       <!-- VIDEO OBJECT -->
       <a-video
@@ -53,7 +60,7 @@
 
   </a-scene>
 
-  <!-- AUTOPLAY VIDEO SAAT MARKER TERDETEKSI -->
+  <!-- AUTOPLAY VIDEO -->
   <script>
     const marker = document.querySelector("a-marker");
     const video = document.querySelector("#video");
